@@ -27,6 +27,7 @@ where [YOUR GOPATH] stands for the path of the Go path in your machine.
 `[YOUR USER DIRECTORY/go]`
 
 In a Mac computer it can be appended to the file **/etc/paths**
+
 In my case I added this line:
 
 `/Users/danilo/go/bin`
