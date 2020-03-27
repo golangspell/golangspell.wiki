@@ -3,7 +3,7 @@ Welcome to the golangspell wiki!
 **Golang Spell** is a productivity platform for building 
 _Microservices_ using **Golang**
 
-**Golang Spell** makes it possible to build lightning fast Microservices in Go in an easy and productive way. Welcome to the tool that will kick out the boilerplate code and drive you through new amazing possibilities!
+**Golang Spell** makes it possible to build lightning fast Microservices in Go in an easy and productive way. Welcome to the platform that will kick out the boilerplate code and drive you through new amazing possibilities!
 
 ***
 
