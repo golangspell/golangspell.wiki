@@ -1,1 +1,1 @@
-![Spell Gopher](https://raw.githubusercontent.com/danilovalente/golangspell/master/img/gopher_spell.png?token=AAJVUD72O2XEPZHZKNKLFHS6Q5OFE)
+![Spell Gopher](http://derobgfa8qo3s.cloudfront.net/images/gopher_spell.png)
