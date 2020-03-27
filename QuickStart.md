@@ -40,9 +40,9 @@ Let's check if the golangspell tool was properly installed with the command:
 
 `golangspell version`
 
-## Checking **Golang Spell Core Spell** version
+## Checking **Golang Spell - Core Spell** version
 
-The Golang Spell automatically install the Core Spell. The Spells are plugins which extend the tool capabilities with new features. The Golang Spell Core Spell is a default Spell from the platform.
+The Golang Spell automatically install the Core Spell. The Spells are plugins which extend the tool capabilities with new features. The Golang Spell - Core Spell is a default Spell from the platform.
 
 The Spell (plugin) version can be checked like this (golangspell version [Spell name]):
 
