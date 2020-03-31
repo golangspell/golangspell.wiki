@@ -47,3 +47,28 @@ The Golang Spell automatically install the Core Spell. The Spells are plugins wh
 The Spell (plugin) version can be checked like this (golangspell version [Spell name]):
 
 `golangspell version golangspell-core`
+
+## Starting a new **Go Microservice**
+
+The steps for creating a new Golang Microservice are:
+
+* Create a new directory for your new Microservice 
+Example: 
+
+Unix based O.S.
+
+`mkdir your-new-app-directory`
+
+Windows cmd
+
+`md your-new-app-directory`
+
+* Enter in your new directory 
+Example: 
+
+`cd your-new-app-directory`
+
+* Initialise the new Microservice using golangspell
+Example:
+
+`golangspell init github.com/<your-Git-account>/<your-new-app> <your-new-app>`
