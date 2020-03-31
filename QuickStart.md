@@ -52,7 +52,8 @@ The Spell (plugin) version can be checked like this (golangspell version [Spell 
 
 The steps for creating a new Golang Microservice are:
 
-* Create a new directory for your new Microservice 
+### Create a new directory for your new Microservice 
+
 Example: 
 
 Unix based O.S.
@@ -63,12 +64,14 @@ Windows cmd
 
 `md your-new-app-directory`
 
-* Enter in your new directory 
+### Enter in your new directory 
+
 Example: 
 
 `cd your-new-app-directory`
 
-* Initialise the new Microservice using golangspell
+### Initialise the new Microservice using golangspell
+
 Example:
 
 `golangspell init github.com/<your-Git-account>/<your-new-app> <your-new-app>`
