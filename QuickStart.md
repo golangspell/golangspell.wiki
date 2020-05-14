@@ -13,7 +13,7 @@ The **Quick Start** will guide you through the first steps to be up and running 
 ## Installing **Golang Spell**:
 In order to install the Golang Spell tool use the command:
 
-`go get github.com/danilovalente/golangspell`
+`go get github.com/golangspell/golangspell`
 
 ## Add binaries to Path
 In some operating systems (on Windows it is done automatically by the Golang installer package) it will be necessary to add the Golang's bin directory to the path of your machine. This path corresponds to:
