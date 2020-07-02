@@ -8,7 +8,7 @@ The **Quick Start** will guide you through the first steps to be up and running 
 
 ## Recommended Tool
 * [Visual Studio Code](https://code.visualstudio.com/download)
-* [Visual Studio Code Go Extension](https://github.com/Microsoft/vscode-go.git)
+* [Visual Studio Code Go Extension](https://github.com/golang/vscode-go)
 
 ## Installing **Golang Spell**:
 In order to install the Golang Spell tool use the command:
@@ -32,7 +32,7 @@ In my case I have added this line:
 
 `/Users/danilo/go/bin`
 
-* Maybe after adding the path you need to create a new terminal
+* After adding the path, the golangspell command will be available when you create a new terminal
 
 ## Checking **Golang Spell** version
 
