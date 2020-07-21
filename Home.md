@@ -8,3 +8,5 @@ _Microservices_ using **Golang**
 ***
 
 You can find here the [QuickStart guide](https://github.com/danilovalente/golangspell/wiki/QuickStart)
+
+You can look for Spells to add to the platform here: [Spells (you can use the available spells and you can build your own as well!)](https://github.com/golangspell/golangspell/wiki/Spells)
