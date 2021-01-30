@@ -12,3 +12,6 @@ You can find here the [QuickStart guide](https://github.com/danilovalente/golang
 You can look for Spells to add to the platform here: [Spells (you can use the available spells and you can build your own as well!)](https://github.com/golangspell/golangspell/wiki/Spells)
 
 Here can be found Articles about the **Golangspell Platform**: [Golangspell Articles](https://github.com/golangspell/golangspell/wiki/Articles)
+
+At this page can be found architecture design info, which can help on the software development lifecycle:
+[Golangspell Architecture](https://github.com/golangspell/architecture/wiki)
