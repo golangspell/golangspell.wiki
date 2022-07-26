@@ -13,9 +13,16 @@ The **Quick Start** will guide you through the first steps to be up and running 
 ## Installing **Golang Spell**:
 In order to install the Golang Spell tool use the command:
 
-`go get github.com/golangspell/golangspell`
+`go install github.com/golangspell/golangspell@latest`
+
+## Checking **Golang Spell** version
+
+Let's check if the golangspell tool was properly installed with the command: 
+
+`golangspell version`
 
 ## Add binaries to Path
+If the golangspell command is not found, it can be related with missing Path.
 In some operating systems (on Windows it is done automatically by the Golang installer package) it will be necessary to add the Golang's bin directory to the path of your machine. This path corresponds to:
 
 `[YOUR GOPATH]/bin`
@@ -33,12 +40,6 @@ In my case I have added this line:
 `/Users/danilo/go/bin`
 
 * After adding the path, the golangspell command will be available when you create a new terminal
-
-## Checking **Golang Spell** version
-
-Let's check if the golangspell tool was properly installed with the command: 
-
-`golangspell version`
 
 ## Checking **Golang Spell - Core Spell** version
 
